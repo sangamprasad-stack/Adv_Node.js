@@ -1,0 +1,372 @@
+[2025-11-26T11:06:35.203Z] INFO GET /api-docs/
+[2025-11-26T11:06:35.264Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:06:35.266Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:06:35.269Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:06:35.271Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:06:35.350Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:06:38.861Z] INFO GET /api-docs/
+[2025-11-26T11:06:38.871Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:06:38.872Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:06:38.873Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:06:38.874Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:06:38.914Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:06:44.240Z] INFO GET /api-docs
+[2025-11-26T11:06:44.243Z] INFO GET /api-docs/
+[2025-11-26T11:06:44.254Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:06:44.254Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:06:44.255Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:06:44.255Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:12:53.475Z] INFO POST /auth/login
+[2025-11-26T11:13:56.349Z] INFO POST /auth/login
+[2025-11-26T11:17:19.283Z] INFO POST /auth/login
+[2025-11-26T11:21:15.578Z] INFO POST /employees
+[2025-11-26T11:24:05.442Z] INFO POST /leaves
+[2025-11-26T11:26:17.332Z] INFO PUT /leaves/1/approve
+[2025-11-26T11:30:59.991Z] INFO POST /employees
+[2025-11-26T11:31:44.499Z] INFO GET /employees
+[2025-11-26T11:38:35.723Z] INFO GET /api-docs/
+[2025-11-26T11:38:35.744Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:38:35.745Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:38:35.747Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:38:35.748Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:38:35.779Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:38:38.692Z] INFO GET /api-docs/
+[2025-11-26T11:38:38.702Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:38:38.704Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:38:38.705Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:38:38.705Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:38:38.735Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:38:38.977Z] INFO GET /api-docs/
+[2025-11-26T11:38:38.987Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:38:38.988Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:38:38.989Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:38:38.989Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:38:39.017Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:38:39.199Z] INFO GET /api-docs/
+[2025-11-26T11:38:39.208Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:38:39.209Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:38:39.209Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:38:39.210Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:38:39.235Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:39:22.738Z] INFO GET /api-docs/
+[2025-11-26T11:39:22.756Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-26T11:39:22.757Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-26T11:39:22.759Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-26T11:39:22.760Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-26T11:39:22.802Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-26T11:39:33.275Z] INFO POST /auth/login
+[2025-11-26T11:39:35.711Z] INFO POST /auth/login
+[2025-11-26T11:40:24.178Z] INFO POST /auth/login
+[2025-11-26T11:40:56.298Z] INFO POST /employees
+[2025-11-26T11:41:09.607Z] INFO GET /employees
+[2025-11-26T11:41:30.211Z] INFO POST /leaves
+[2025-11-26T11:41:50.892Z] INFO PUT /leaves/2/reject
+[2025-11-26T11:42:01.454Z] INFO GET /leaves
+[2025-11-26T11:43:40.943Z] INFO POST /auth/login
+[2025-11-26T11:45:41.621Z] INFO POST /employees
+[2025-11-26T11:46:30.240Z] INFO GET /employees
+[2025-11-26T11:47:17.546Z] INFO POST /leaves
+[2025-11-26T11:48:02.299Z] INFO GET /leaves
+[2025-11-26T11:48:43.383Z] INFO PUT /leaves/4/reject
+[2025-11-26T11:48:58.654Z] INFO PUT /leaves/3/reject
+[2025-11-26T11:49:26.889Z] INFO GET /leaves
+[2025-11-27T03:06:57.853Z] INFO GET /
+[2025-11-27T03:06:57.988Z] INFO GET /favicon.ico
+[2025-11-27T03:09:08.248Z] INFO GET /
+[2025-11-27T03:10:19.022Z] INFO GET /
+[2025-11-27T03:11:54.000Z] INFO GET /login
+[2025-11-27T03:21:46.245Z] INFO GET /login
+[2025-11-27T03:21:56.408Z] INFO GET /api-docs
+[2025-11-27T03:21:56.417Z] INFO GET /api-docs/
+[2025-11-27T03:21:56.449Z] INFO GET /api-docs/swagger-ui.css
+[2025-11-27T03:21:56.454Z] INFO GET /api-docs/swagger-ui-bundle.js
+[2025-11-27T03:21:56.457Z] INFO GET /api-docs/swagger-ui-standalone-preset.js
+[2025-11-27T03:21:56.458Z] INFO GET /api-docs/swagger-ui-init.js
+[2025-11-27T03:21:56.877Z] INFO GET /api-docs/favicon-32x32.png
+[2025-11-27T03:24:02.958Z] INFO POST /auth/login
+[2025-11-27T03:51:06.851Z] INFO POST /auth/login
+[2025-11-27T03:52:31.910Z] INFO GET /employees
+[2025-11-27T03:52:51.546Z] INFO POST /employees
+[2025-11-27T03:53:03.587Z] INFO GET /employees
+[2025-11-27T03:53:24.349Z] INFO POST /leaves
+[2025-11-27T03:53:48.818Z] INFO PUT /leaves/1/approve
+[2025-11-27T08:23:03.089Z] INFO [2025-11-27T08:23:03.088Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:23:03.150Z] INFO [2025-11-27T08:23:03.150Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:23:03.154Z] INFO [2025-11-27T08:23:03.154Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:23:03.157Z] INFO [2025-11-27T08:23:03.156Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:23:03.159Z] INFO [2025-11-27T08:23:03.159Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:23:03.506Z] INFO [2025-11-27T08:23:03.506Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:29:44.650Z] INFO [2025-11-27T08:29:44.650Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:29:44.690Z] INFO [2025-11-27T08:29:44.690Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:29:44.695Z] INFO [2025-11-27T08:29:44.695Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:29:44.698Z] INFO [2025-11-27T08:29:44.698Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:29:44.700Z] INFO [2025-11-27T08:29:44.700Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:29:45.009Z] INFO [2025-11-27T08:29:45.009Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:29:47.385Z] INFO [2025-11-27T08:29:47.385Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:29:47.431Z] INFO [2025-11-27T08:29:47.431Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:29:47.433Z] INFO [2025-11-27T08:29:47.433Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:29:47.433Z] INFO [2025-11-27T08:29:47.433Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:29:47.434Z] INFO [2025-11-27T08:29:47.434Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:29:47.570Z] INFO [2025-11-27T08:29:47.570Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:29:49.639Z] INFO [2025-11-27T08:29:49.639Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:29:49.674Z] INFO [2025-11-27T08:29:49.674Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:29:49.681Z] INFO [2025-11-27T08:29:49.681Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:29:49.682Z] INFO [2025-11-27T08:29:49.682Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:29:49.683Z] INFO [2025-11-27T08:29:49.683Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:31:54.510Z] INFO [2025-11-27T08:31:54.510Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:31:54.556Z] INFO [2025-11-27T08:31:54.556Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:31:54.557Z] INFO [2025-11-27T08:31:54.557Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:31:54.559Z] INFO [2025-11-27T08:31:54.559Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:31:54.561Z] INFO [2025-11-27T08:31:54.561Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:31:54.889Z] INFO [2025-11-27T08:31:54.889Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:31:57.323Z] INFO [2025-11-27T08:31:57.323Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:31:57.357Z] INFO [2025-11-27T08:31:57.357Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:31:57.358Z] INFO [2025-11-27T08:31:57.358Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:31:57.358Z] INFO [2025-11-27T08:31:57.358Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:31:57.360Z] INFO [2025-11-27T08:31:57.360Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:31:57.496Z] INFO [2025-11-27T08:31:57.496Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:32:13.659Z] INFO [2025-11-27T08:32:13.658Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:32:13.702Z] INFO [2025-11-27T08:32:13.702Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:32:13.707Z] INFO [2025-11-27T08:32:13.707Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:32:13.711Z] INFO [2025-11-27T08:32:13.711Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:32:13.712Z] INFO [2025-11-27T08:32:13.712Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:32:13.868Z] INFO [2025-11-27T08:32:13.868Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:32:18.536Z] INFO [2025-11-27T08:32:18.536Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:32:18.571Z] INFO [2025-11-27T08:32:18.571Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:32:18.573Z] INFO [2025-11-27T08:32:18.572Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:32:18.574Z] INFO [2025-11-27T08:32:18.574Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:32:18.576Z] INFO [2025-11-27T08:32:18.575Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:32:18.663Z] INFO [2025-11-27T08:32:18.663Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:32:20.529Z] INFO [2025-11-27T08:32:20.529Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:32:20.572Z] INFO [2025-11-27T08:32:20.572Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:32:20.573Z] INFO [2025-11-27T08:32:20.573Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:32:20.574Z] INFO [2025-11-27T08:32:20.574Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:32:20.575Z] INFO [2025-11-27T08:32:20.575Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:32:20.646Z] INFO [2025-11-27T08:32:20.646Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:40:49.798Z] INFO [2025-11-27T08:40:49.798Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:40:49.839Z] INFO [2025-11-27T08:40:49.839Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:40:49.842Z] INFO [2025-11-27T08:40:49.842Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:40:49.844Z] INFO [2025-11-27T08:40:49.844Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:40:49.845Z] INFO [2025-11-27T08:40:49.845Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:40:50.153Z] INFO [2025-11-27T08:40:50.153Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:40:53.699Z] INFO [2025-11-27T08:40:53.699Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:40:53.744Z] INFO [2025-11-27T08:40:53.744Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:40:53.745Z] INFO [2025-11-27T08:40:53.745Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:40:53.746Z] INFO [2025-11-27T08:40:53.746Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:40:53.747Z] INFO [2025-11-27T08:40:53.747Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:40:53.881Z] INFO [2025-11-27T08:40:53.881Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T08:41:16.859Z] INFO [2025-11-27T08:41:16.857Z] GET /api-docs/ - token: NONE
+[2025-11-27T08:41:16.898Z] INFO [2025-11-27T08:41:16.898Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T08:41:16.901Z] INFO [2025-11-27T08:41:16.901Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T08:41:16.904Z] INFO [2025-11-27T08:41:16.904Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T08:41:16.907Z] INFO [2025-11-27T08:41:16.907Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T08:41:16.990Z] INFO [2025-11-27T08:41:16.990Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:22:36.267Z] INFO [2025-11-27T15:22:36.267Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:22:36.300Z] INFO [2025-11-27T15:22:36.300Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:22:36.303Z] INFO [2025-11-27T15:22:36.303Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:22:36.306Z] INFO [2025-11-27T15:22:36.306Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:22:36.308Z] INFO [2025-11-27T15:22:36.307Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:22:36.602Z] INFO [2025-11-27T15:22:36.602Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:23:17.013Z] INFO [2025-11-27T15:23:17.013Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:23:17.052Z] INFO [2025-11-27T15:23:17.051Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:23:17.057Z] INFO [2025-11-27T15:23:17.057Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:23:17.058Z] INFO [2025-11-27T15:23:17.058Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:23:17.059Z] INFO [2025-11-27T15:23:17.059Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:23:17.198Z] INFO [2025-11-27T15:23:17.198Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:23:21.712Z] INFO [2025-11-27T15:23:21.712Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:23:21.754Z] INFO [2025-11-27T15:23:21.754Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:23:21.755Z] INFO [2025-11-27T15:23:21.755Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:23:21.756Z] INFO [2025-11-27T15:23:21.756Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:23:21.756Z] INFO [2025-11-27T15:23:21.756Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:23:21.852Z] INFO [2025-11-27T15:23:21.852Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:23:38.568Z] INFO [2025-11-27T15:23:38.566Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:23:38.607Z] INFO [2025-11-27T15:23:38.606Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:23:38.609Z] INFO [2025-11-27T15:23:38.609Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:23:38.612Z] INFO [2025-11-27T15:23:38.612Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:23:38.615Z] INFO [2025-11-27T15:23:38.615Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:23:38.691Z] INFO [2025-11-27T15:23:38.691Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:57:37.259Z] INFO [2025-11-27T15:57:37.259Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:57:37.298Z] INFO [2025-11-27T15:57:37.298Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:57:37.300Z] INFO [2025-11-27T15:57:37.300Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:57:37.304Z] INFO [2025-11-27T15:57:37.304Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:57:37.306Z] INFO [2025-11-27T15:57:37.306Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:57:37.586Z] INFO [2025-11-27T15:57:37.586Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:57:41.617Z] INFO [2025-11-27T15:57:41.617Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:57:41.653Z] INFO [2025-11-27T15:57:41.653Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:57:41.654Z] INFO [2025-11-27T15:57:41.654Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:57:41.655Z] INFO [2025-11-27T15:57:41.655Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:57:41.655Z] INFO [2025-11-27T15:57:41.655Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:57:41.790Z] INFO [2025-11-27T15:57:41.790Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:57:42.432Z] INFO [2025-11-27T15:57:42.432Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:57:42.455Z] INFO [2025-11-27T15:57:42.455Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:57:42.456Z] INFO [2025-11-27T15:57:42.456Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:57:42.456Z] INFO [2025-11-27T15:57:42.456Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:57:42.457Z] INFO [2025-11-27T15:57:42.457Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:57:42.550Z] INFO [2025-11-27T15:57:42.550Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T15:58:03.496Z] INFO [2025-11-27T15:58:03.494Z] GET /api-docs/ - token: NONE
+[2025-11-27T15:58:03.533Z] INFO [2025-11-27T15:58:03.533Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T15:58:03.535Z] INFO [2025-11-27T15:58:03.535Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T15:58:03.538Z] INFO [2025-11-27T15:58:03.538Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T15:58:03.540Z] INFO [2025-11-27T15:58:03.540Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T15:58:03.639Z] INFO [2025-11-27T15:58:03.639Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:20:47.410Z] INFO [2025-11-27T16:20:47.410Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:20:47.436Z] INFO [2025-11-27T16:20:47.436Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:20:47.442Z] INFO [2025-11-27T16:20:47.442Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:20:47.444Z] INFO [2025-11-27T16:20:47.444Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:20:47.448Z] INFO [2025-11-27T16:20:47.448Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:20:47.754Z] INFO [2025-11-27T16:20:47.754Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:27:37.826Z] INFO [2025-11-27T16:27:37.826Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:27:37.860Z] INFO [2025-11-27T16:27:37.860Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:27:37.863Z] INFO [2025-11-27T16:27:37.863Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:27:37.866Z] INFO [2025-11-27T16:27:37.866Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:27:37.875Z] INFO [2025-11-27T16:27:37.875Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:27:38.163Z] INFO [2025-11-27T16:27:38.163Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:27:55.756Z] INFO [2025-11-27T16:27:55.754Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:27:55.795Z] INFO [2025-11-27T16:27:55.795Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:27:55.798Z] INFO [2025-11-27T16:27:55.798Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:27:55.802Z] INFO [2025-11-27T16:27:55.801Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:27:55.805Z] INFO [2025-11-27T16:27:55.805Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:27:55.954Z] INFO [2025-11-27T16:27:55.954Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:31:02.199Z] INFO [2025-11-27T16:31:02.197Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:31:02.248Z] INFO [2025-11-27T16:31:02.248Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:31:02.251Z] INFO [2025-11-27T16:31:02.250Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:31:02.254Z] INFO [2025-11-27T16:31:02.254Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:31:02.255Z] INFO [2025-11-27T16:31:02.255Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:31:02.374Z] INFO [2025-11-27T16:31:02.374Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:37:43.461Z] INFO [2025-11-27T16:37:43.460Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:37:43.499Z] INFO [2025-11-27T16:37:43.499Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:37:43.501Z] INFO [2025-11-27T16:37:43.501Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:37:43.505Z] INFO [2025-11-27T16:37:43.505Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:37:43.508Z] INFO [2025-11-27T16:37:43.508Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:37:43.807Z] INFO [2025-11-27T16:37:43.807Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:40:21.698Z] INFO [2025-11-27T16:40:21.697Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:40:21.734Z] INFO [2025-11-27T16:40:21.734Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:40:21.736Z] INFO [2025-11-27T16:40:21.736Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:40:21.740Z] INFO [2025-11-27T16:40:21.740Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:40:21.741Z] INFO [2025-11-27T16:40:21.741Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:40:21.880Z] INFO [2025-11-27T16:40:21.880Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:41:04.804Z] INFO [2025-11-27T16:41:04.802Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:41:04.843Z] INFO [2025-11-27T16:41:04.842Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:41:04.844Z] INFO [2025-11-27T16:41:04.844Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:41:04.848Z] INFO [2025-11-27T16:41:04.848Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:41:04.849Z] INFO [2025-11-27T16:41:04.849Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:41:04.976Z] INFO [2025-11-27T16:41:04.976Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:41:07.738Z] INFO [2025-11-27T16:41:07.738Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:41:07.776Z] INFO [2025-11-27T16:41:07.776Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:41:07.777Z] INFO [2025-11-27T16:41:07.777Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:41:07.779Z] INFO [2025-11-27T16:41:07.779Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:41:07.780Z] INFO [2025-11-27T16:41:07.780Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:41:07.900Z] INFO [2025-11-27T16:41:07.900Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:41:14.946Z] INFO [2025-11-27T16:41:14.946Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:41:14.992Z] INFO [2025-11-27T16:41:14.992Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:41:14.995Z] INFO [2025-11-27T16:41:14.995Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:41:14.996Z] INFO [2025-11-27T16:41:14.996Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:41:14.997Z] INFO [2025-11-27T16:41:14.997Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:45:47.824Z] INFO [2025-11-27T16:45:47.823Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:45:47.858Z] INFO [2025-11-27T16:45:47.858Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:45:47.861Z] INFO [2025-11-27T16:45:47.861Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:45:47.865Z] INFO [2025-11-27T16:45:47.865Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:45:47.868Z] INFO [2025-11-27T16:45:47.868Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:45:48.181Z] INFO [2025-11-27T16:45:48.181Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:51:17.905Z] INFO [2025-11-27T16:51:17.903Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:51:17.943Z] INFO [2025-11-27T16:51:17.943Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:51:17.945Z] INFO [2025-11-27T16:51:17.945Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:51:17.948Z] INFO [2025-11-27T16:51:17.948Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:51:17.953Z] INFO [2025-11-27T16:51:17.953Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:51:18.261Z] INFO [2025-11-27T16:51:18.261Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T16:54:01.475Z] INFO [2025-11-27T16:54:01.473Z] GET /api-docs/ - token: NONE
+[2025-11-27T16:54:01.512Z] INFO [2025-11-27T16:54:01.512Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T16:54:01.514Z] INFO [2025-11-27T16:54:01.514Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T16:54:01.517Z] INFO [2025-11-27T16:54:01.517Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T16:54:01.520Z] INFO [2025-11-27T16:54:01.520Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T16:54:01.811Z] INFO [2025-11-27T16:54:01.811Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:36:41.908Z] INFO [2025-11-27T17:36:41.906Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:36:41.956Z] INFO [2025-11-27T17:36:41.956Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:36:41.958Z] INFO [2025-11-27T17:36:41.958Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:36:41.961Z] INFO [2025-11-27T17:36:41.961Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:36:41.962Z] INFO [2025-11-27T17:36:41.962Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:36:42.255Z] INFO [2025-11-27T17:36:42.255Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:38:11.465Z] INFO [2025-11-27T17:38:11.465Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:38:11.503Z] INFO [2025-11-27T17:38:11.503Z] GET /.well-known/appspecific/com.chrome.devtools.json - token: NONE
+[2025-11-27T17:38:11.946Z] INFO [2025-11-27T17:38:11.946Z] GET /api-docs/swagger-ui.css.map - token: NONE
+[2025-11-27T17:38:15.818Z] INFO [2025-11-27T17:38:15.818Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:38:15.877Z] INFO [2025-11-27T17:38:15.877Z] GET /.well-known/appspecific/com.chrome.devtools.json - token: NONE
+[2025-11-27T17:38:15.880Z] INFO [2025-11-27T17:38:15.880Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:38:15.884Z] INFO [2025-11-27T17:38:15.884Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:38:15.885Z] INFO [2025-11-27T17:38:15.885Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:38:15.888Z] INFO [2025-11-27T17:38:15.888Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:38:15.916Z] INFO [2025-11-27T17:38:15.916Z] GET /api-docs/swagger-ui.css.map - token: NONE
+[2025-11-27T17:38:16.266Z] INFO [2025-11-27T17:38:16.266Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:38:21.885Z] INFO [2025-11-27T17:38:21.885Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:38:21.953Z] INFO [2025-11-27T17:38:21.953Z] GET /.well-known/appspecific/com.chrome.devtools.json - token: NONE
+[2025-11-27T17:38:21.958Z] INFO [2025-11-27T17:38:21.958Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:38:21.962Z] INFO [2025-11-27T17:38:21.962Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:38:21.964Z] INFO [2025-11-27T17:38:21.964Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:38:21.966Z] INFO [2025-11-27T17:38:21.966Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:38:22.043Z] INFO [2025-11-27T17:38:22.043Z] GET /api-docs/swagger-ui.css.map - token: NONE
+[2025-11-27T17:39:43.569Z] INFO [2025-11-27T17:39:43.567Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:39:43.632Z] INFO [2025-11-27T17:39:43.632Z] GET /.well-known/appspecific/com.chrome.devtools.json - token: NONE
+[2025-11-27T17:39:43.637Z] INFO [2025-11-27T17:39:43.637Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:39:43.640Z] INFO [2025-11-27T17:39:43.640Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:39:43.641Z] INFO [2025-11-27T17:39:43.641Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:39:43.643Z] INFO [2025-11-27T17:39:43.643Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:39:43.667Z] INFO [2025-11-27T17:39:43.667Z] GET /api-docs/swagger-ui.css.map - token: NONE
+[2025-11-27T17:39:43.834Z] INFO [2025-11-27T17:39:43.834Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:42:03.102Z] INFO [2025-11-27T17:42:03.102Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:42:03.174Z] INFO [2025-11-27T17:42:03.174Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:42:03.179Z] INFO [2025-11-27T17:42:03.179Z] GET /.well-known/appspecific/com.chrome.devtools.json - token: NONE
+[2025-11-27T17:42:03.184Z] INFO [2025-11-27T17:42:03.184Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:42:03.185Z] INFO [2025-11-27T17:42:03.185Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:42:03.187Z] INFO [2025-11-27T17:42:03.187Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:42:03.255Z] INFO [2025-11-27T17:42:03.255Z] GET /api-docs/swagger-ui.css.map - token: NONE
+[2025-11-27T17:42:03.385Z] INFO [2025-11-27T17:42:03.385Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:46:11.402Z] INFO [2025-11-27T17:46:11.400Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:46:11.464Z] INFO [2025-11-27T17:46:11.464Z] GET /.well-known/appspecific/com.chrome.devtools.json - token: NONE
+[2025-11-27T17:46:11.470Z] INFO [2025-11-27T17:46:11.470Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:46:11.476Z] INFO [2025-11-27T17:46:11.476Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:46:11.479Z] INFO [2025-11-27T17:46:11.479Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:46:11.481Z] INFO [2025-11-27T17:46:11.481Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:46:11.514Z] INFO [2025-11-27T17:46:11.514Z] GET /api-docs/swagger-ui.css.map - token: NONE
+[2025-11-27T17:46:11.863Z] INFO [2025-11-27T17:46:11.863Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:46:50.702Z] INFO [2025-11-27T17:46:50.702Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:46:50.736Z] INFO [2025-11-27T17:46:50.736Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:46:50.740Z] INFO [2025-11-27T17:46:50.740Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:46:50.743Z] INFO [2025-11-27T17:46:50.743Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:46:50.746Z] INFO [2025-11-27T17:46:50.745Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:46:51.036Z] INFO [2025-11-27T17:46:51.036Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:53:00.987Z] INFO [2025-11-27T17:53:00.985Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:53:01.026Z] INFO [2025-11-27T17:53:01.026Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:53:01.030Z] INFO [2025-11-27T17:53:01.030Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:53:01.033Z] INFO [2025-11-27T17:53:01.033Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:53:01.034Z] INFO [2025-11-27T17:53:01.034Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:53:01.344Z] INFO [2025-11-27T17:53:01.344Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T17:57:45.223Z] INFO [2025-11-27T17:57:45.221Z] GET /api-docs/ - token: NONE
+[2025-11-27T17:57:45.265Z] INFO [2025-11-27T17:57:45.265Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T17:57:45.267Z] INFO [2025-11-27T17:57:45.267Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T17:57:45.270Z] INFO [2025-11-27T17:57:45.270Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T17:57:45.273Z] INFO [2025-11-27T17:57:45.273Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T17:57:45.576Z] INFO [2025-11-27T17:57:45.575Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T18:00:39.425Z] INFO [2025-11-27T18:00:39.423Z] GET /api-docs/ - token: NONE
+[2025-11-27T18:00:39.468Z] INFO [2025-11-27T18:00:39.468Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T18:00:39.470Z] INFO [2025-11-27T18:00:39.470Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T18:00:39.473Z] INFO [2025-11-27T18:00:39.473Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T18:00:39.475Z] INFO [2025-11-27T18:00:39.475Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T18:00:39.787Z] INFO [2025-11-27T18:00:39.787Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T18:06:39.156Z] INFO [2025-11-27T18:06:39.155Z] GET /api-docs/ - token: NONE
+[2025-11-27T18:06:39.203Z] INFO [2025-11-27T18:06:39.203Z] GET /api-docs/swagger-ui.css - token: NONE
+[2025-11-27T18:06:39.205Z] INFO [2025-11-27T18:06:39.205Z] GET /api-docs/swagger-ui-bundle.js - token: NONE
+[2025-11-27T18:06:39.209Z] INFO [2025-11-27T18:06:39.209Z] GET /api-docs/swagger-ui-standalone-preset.js - token: NONE
+[2025-11-27T18:06:39.211Z] INFO [2025-11-27T18:06:39.210Z] GET /api-docs/swagger-ui-init.js - token: NONE
+[2025-11-27T18:06:39.524Z] INFO [2025-11-27T18:06:39.524Z] GET /api-docs/favicon-32x32.png - token: NONE
+[2025-11-27T18:08:31.637Z] INFO [2025-11-27T18:08:31.637Z] POST /students - token: NONE
+[2025-11-27T18:12:14.433Z] INFO [2025-11-27T18:12:14.433Z] POST /courses - token: NONE
+[2025-11-27T18:13:28.774Z] INFO [2025-11-27T18:13:28.774Z] POST /enrollments - token: NONE
+[2025-11-27T18:15:07.341Z] INFO [2025-11-27T18:15:07.341Z] GET /enrollments?status=PENDING - token: NONE
+[2025-11-27T18:15:50.059Z] INFO [2025-11-27T18:15:50.059Z] GET /enrollments?status=APPROVED - token: NONE
+[2025-11-27T18:15:57.954Z] INFO [2025-11-27T18:15:57.954Z] GET /enrollments?status=REJECTED - token: NONE
+[2025-11-27T18:17:12.803Z] INFO [2025-11-27T18:17:12.803Z] PUT /enrollments/1/approve - token: ***
+[2025-11-27T18:17:24.507Z] INFO [2025-11-27T18:17:24.507Z] PUT /enrollments/1/approve - token: ***
+[2025-11-27T18:19:09.718Z] INFO [2025-11-27T18:19:09.718Z] POST /auth/login - token: NONE
+[2025-11-27T18:19:34.879Z] INFO [2025-11-27T18:19:34.879Z] PUT /enrollments/1/approve - token: ***
+[2025-11-27T18:20:15.785Z] INFO [2025-11-27T18:20:15.785Z] PUT /enrollments/1/approve - token: ***
+[2025-11-27T18:21:12.833Z] INFO [2025-11-27T18:21:12.833Z] PUT /enrollments/1/approve - token: ***
