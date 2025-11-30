@@ -5,7 +5,7 @@ const { createCourse, getCourses, getCourseById, uploadMaterial } = require('../
 
 const router = express.Router();
 
-router.post('/', auth, permit('admin'), createCourse);
+router.post('/', auth, permit('instructor'), createCourse);
 router.get('/', auth, getCourses);
 router.get('/:id', auth, getCourseById);
 router.post('/:id/materials', auth, permit('instructor'), upload.single('file'), uploadMaterial);
